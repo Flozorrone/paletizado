@@ -1,0 +1,2 @@
+# paletizado
+sistema paletizado
